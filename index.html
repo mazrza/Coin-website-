@@ -1,1 +1,44 @@
-<!DOCTYPE html><html><head><meta charset='utf-8'><title>TikTok Coins</title></head><body><h1>Home</h1><a href='search.html'>Search User</a></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok Coins</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/a/a9/TikTok_logo.svg">
+    <span class="title">Get Coins</span>
+</div>
+
+<!-- SEARCH BOX -->
+<div class="search-box">
+    <input type="text" id="usernameInput" placeholder="Search TikTok username...">
+    <button onclick="searchUser()">Search</button>
+</div>
+
+<!-- MENU SECTION -->
+<div class="menu">
+    <a href="search.html" class="menu-btn">🔍 Search User</a>
+    <a href="coins.html" class="menu-btn">💰 Buy Coins</a>
+    <a href="wallet.html" class="menu-btn">👜 Wallet</a>
+    <a href="payment.html" class="menu-btn">💳 Payment</a>
+</div>
+
+<script>
+function searchUser() {
+    let username = document.getElementById("usernameInput").value.trim();
+    if (username === "") {
+        alert("Enter a username");
+        return;
+    }
+    window.location.href = "search.html?user=" + encodeURIComponent(username);
+}
+</script>
+
+</body>
+</html>

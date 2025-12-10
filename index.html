@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Get Coins</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <span class="back">←</span>
+    <h2>Get Coins</h2>
+    <span class="logout">Log out</span>
+  </header>
+
+  <section class="profile">
+    <img src="avatar.png" class="avatar">
+    <div>
+      <h3>pradip0055</h3>
+      <p>0 coins</p>
+    </div>
+  </section>
+
+  <h4 class="section-title">Recharge</h4>
+  <p class="discount">Save up to 31% compared to in-app purchase</p>
+
+  <div class="grid">
+    <div class="card" data-price="0.74" data-coins="70">70 coins <br> $0.74</div>
+    <div class="card" data-price="3.7" data-coins="350">350 coins <br> $3.7</div>
+    <div class="card" data-price="7.4" data-coins="700">700 coins <br> $7.4</div>
+    <div class="card" data-price="14.8" data-coins="1400">1,400 coins <br> $14.8</div>
+    <div class="card" data-price="37" data-coins="3500">3,500 coins <br> $37</div>
+    <div class="card" data-price="74" data-coins="7000">7,000 coins <br> $74</div>
+  </div>
+
+  <footer>
+    <div class="total">Total: $<span id="totalAmount">0.00</span></div>
+    <button id="payBtn">Pay</button>
+  </footer>
+
+</div>
+
+<!-- Payment Simulation Popup -->
+<div class="payment-modal" id="paymentModal">
+  <div class="payment-box">
+    <h3>Processing Payment...</h3>
+    <p id="paymentStatus">Please wait</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
